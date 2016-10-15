@@ -1,7 +1,7 @@
 Welcome to the contact-app wiki!
 
 # Contact OTP App.
-This web application can send an OTP (via SMS) to a list of contacts, one at a time.
+This web application can send a text message like OTP, etc.  (via SMS) to a list of contacts, one at a time.
 ## Setting up App on your machine. 
 After cloning repository, follow the following steps: 
 
